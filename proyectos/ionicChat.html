@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ionic - Mini Chat Global</title>
+    <link rel="stylesheet" href="../estilos.css">
+</head>
+
+<body>
+
+<header class="header">
+        <div class="header__logo-container">
+            <a href="../index.html" class="header__logo-link">
+                <span class="header__logo-text">Mi Portafolio</span>
+            </a>
+        </div>
+
+
+    <input class="header__checkbox" type="checkbox" id="open-menu">
+
+    <label class="header__open-nav-button" for="open-menu" aria-label="Abrir menú">
+        ☰
+    </label>
+
+    <nav class="header__nav">
+        <ul class="header__nav-list">
+            <li class="header__nav-item"><a href="#profile">Sobre mí</a></li>
+            <li class="header__nav-item"><a href="#portfolio">Proyectos</a></li>
+            <li class="header__nav-item"><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="project">
+
+    <section class="project__header">
+        <h1>Mini Chat Global – Ionic</h1>
+        <p class="project__subtitle">Aplicación móvil con chat en tiempo real, roles de usuario y panel de administración, desarrollada con Ionic y Angular.</p>
+    </section>
+
+    <section class="project__content">
+        <h2>Descripción</h2>
+        <p>
+            Aplicación móvil desarrollada con Ionic que permite la comunicación en tiempo real 
+            entre usuarios clientes y un administrador. El sistema cuenta con registro, login con 
+            roles, listado de usuarios conectados y un chat general donde los clientes pueden 
+            interactuar libremente.  
+            <br><br>
+            El administrador, además de participar en el chat, tiene acceso a un panel donde 
+            puede activar o desactivar cuentas de usuarios, administrando así quién puede 
+            ingresar al sistema. El proyecto está construido usando servicios, componentes 
+            modulares y persistencia basada en Firebase.
+        </p>
+    </section>
+
+    <section class="project__content">
+        <h2>Mi participación</h2>
+        <p>
+            Desarrollo completo del frontend móvil en Ionic y Angular, incluyendo registro, login con roles, chat en tiempo real 
+            y panel de administración. Implementé los servicios de usuarios, chat y autenticación, integración con Firebase 
+            para persistencia y gestión de datos, y diseño adaptable a dispositivos móviles.
+        </p>
+    </section>
+
+    <section class="project__content">
+        <h2>Características principales</h2>
+        <ul class="project__list">
+            <li>Registro de usuarios con rol cliente.</li>
+            <li>Login con roles: cliente y administrador.</li>
+            <li>Listado de usuarios conectados al chat.</li>
+            <li>Chat global en tiempo real.</li>
+            <li>Panel del administrador para activar/desactivar cuentas.</li>
+            <li>Servicios para lógica de usuarios, chat y autenticación.</li>
+            <li>Interfaz adaptable para dispositivos móviles.</li>
+        </ul>
+    </section>
+
+    <section class="project__content">
+        <h2>Tecnologías utilizadas</h2>
+        <ul class="project__tech">
+            <li>Ionic</li>
+            <li>Angular</li>
+            <li>TypeScript</li>
+            <li>Firebase Auth</li>
+            <li>Firestore / Realtime Database</li>
+            <li>HTML / CSS</li>
+        </ul>
+    </section>
+
+<!--  
+    <section class="project__content">
+        <h2>Estructura del proyecto</h2>
+        <ul class="project__list">
+            <li><strong>auth.service.ts</strong> – Registro, login y roles.</li>
+            <li><strong>chat.service.ts</strong> – Envío/recepción de mensajes.</li>
+            <li><strong>users.service.ts</strong> – Activar/desactivar usuarios.</li>
+            <li><strong>login.page.ts</strong> – Formulario de inicio de sesión.</li>
+            <li><strong>register.page.ts</strong> – Página de registro.</li>
+            <li><strong>chat.page.ts</strong> – UI principal del chat.</li>
+            <li><strong>admin.page.ts</strong> – Panel para gestión de cuentas.</li>
+            <li><strong>role.guard.ts</strong> – Control de acceso para administrador.</li>
+        </ul>
+    </section>
+-->
+
+    <section class="project__content">
+        <h2>Repositorio</h2>
+        <p>
+            <a href="https://github.com/JaviLopez7/miniChatglobal" target="_blank"
+            style="text-decoration: none;">
+                Ver repositorio en GitHub
+            </a>
+        </p>
+    </section>
+
+    <section class="project__content">
+        <h2>Demo</h2>
+        <p><a href="https://appchat-b64db.web.app/" target="_blank" style="text-decoration: none;">Acceder</a></p>
+    </section>
+
+    <div class="project__buttons">
+        <a class="project__button" href="../index.html#portfolio">Volver al portafolio</a>
+    </div>
+
+</main>
+
+<footer>
+        <strong>Javier López</strong> · Analista de Sistemas  
+        <br>
+        © 2025 · Todos los derechos reservados
+</footer>
+
+</body>
+</html>

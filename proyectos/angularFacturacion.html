@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angular - Sistema de Facturación</title>
+    <link rel="stylesheet" href="../estilos.css">
+</head>
+
+<body>
+
+<header class="header">
+        <div class="header__logo-container">
+            <a href="../index.html" class="header__logo-link">
+                <span class="header__logo-text">Mi Portafolio</span>
+            </a>
+        </div>
+
+
+    <input class="header__checkbox" type="checkbox" id="open-menu">
+
+    <label class="header__open-nav-button" for="open-menu" aria-label="Abrir menú">
+        ☰
+    </label>
+
+    <nav class="header__nav">
+        <ul class="header__nav-list">
+            <li class="header__nav-item"><a href="#profile">Sobre mí</a></li>
+            <li class="header__nav-item"><a href="#portfolio">Proyectos</a></li>
+            <li class="header__nav-item"><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="project">
+
+    <section class="project__header">
+        <h1>Sistema de Facturación – Angular</h1>
+        <p class="project__subtitle">
+            Aplicación web de facturación con login, gestión de productos y facturas dinámicas. 
+            Incluye conversión de precios ARS ↔ USD mediante API BCRA y validaciones avanzadas.
+        </p>
+    </section>
+
+    <section class="project__content">
+        <h2>Descripción</h2>
+        <p>
+            Proyecto desarrollado como parte del primer parcial de Angular. La aplicación permite 
+            registrar usuarios, gestionar productos, generar facturas dinámicas y convertir precios 
+            entre pesos argentinos (ARS) y dólares (USD) consumiendo la API oficial del Banco Central 
+            de la República Argentina (BCRA).  
+            <br><br>
+            Cuenta con autenticación mediante un backend en NodeJS, formularios reactivos con 
+            validaciones y persistencia opcional en localStorage o base de datos.
+        </p>
+    </section>
+
+    <section class="project__content">
+        <h2>Mi participación</h2>
+        <p>
+            Desarrollo completo del frontend en Angular y conexión con backend en NodeJS.
+            Implementé login/registro, formularios reactivos con validaciones, CRUD de productos,
+            facturación dinámica con @Input() / @Output(), consumo de API BCRA y persistencia en 
+            LocalStorage/MySQL. 
+            Actualmente en versión funcional como prototipo académico.
+        </p>
+    </section>
+
+    <section class="project__content">
+        <h2>Funcionalidades principales</h2>
+        <ul class="project__list">
+            <li>Registro e inicio de sesión con backend NodeJS.</li>
+            <li>Formularios reactivos con validaciones avanzadas.</li>
+            <li>CRUD de productos con descripción, precio y categoría.</li>
+            <li>Facturación dinámica con @Input() / @Output().</li>
+            <li>Conversión de precios ARS ↔ USD mediante API del BCRA.</li>
+            <li>Búsqueda y filtrado de productos usando Pipe personalizado.</li>
+            <li>Navegación con rutas Angular.</li>
+        </ul>
+    </section>
+
+    <section class="project__content">
+        <h2>Tecnologías utilizadas</h2>
+        <ul class="project__tech">
+            <li>Angular</li>
+            <li>TypeScript</li>
+            <li>Angular Material / Bootstrap</li>
+            <li>NodeJS (backend de autenticación)</li>
+            <li>API BCRA</li>
+            <li>LocalStorage / MySQL</li>
+            <li>HTML / CSS</li>
+        </ul>
+    </section>
+
+<!-- 
+    <section class="project__content">
+        <h2>Estructura del proyecto</h2>
+        <ul class="project__list">
+            <li><strong>auth.service.ts</strong> – Login / Registro con API.</li>
+            <li><strong>products.service.ts</strong> – Gestión de productos.</li>
+            <li><strong>currency.service.ts</strong> – Consumo de API BCRA.</li>
+            <li><strong>login / register components</strong> – Formularios de acceso.</li>
+            <li><strong>products component</strong> – Listado + búsqueda con Pipe.</li>
+            <li><strong>invoice component</strong> – Facturación con @Input/@Output.</li>
+            <li><strong>app-routing.module.ts</strong> – Navegación.</li>
+        </ul>
+    </section>
+-->
+
+    <!-- REPOSITORIO -->
+    <section class="project__content">
+        <h2>Repositorio</h2>
+        <p>
+            <a href="https://github.com/JaviLopez7/facturacion" 
+                target="_blank" 
+                rel="noopener"
+                style="text-decoration: none;">
+                Ver repositorio en GitHub
+            </a>
+        </p>
+    </section>
+
+    <section class="project__content">
+        <h2>Demo</h2>
+        <p>
+            <a href="https://comercio-7a648.web.app/" target="_blank" rel="noopener" class="project__link" style="text-decoration: none;">
+                Ver demo en vivo
+            </a>
+        </p>
+    </section>
+
+    <div class="project__buttons">
+        <a class="project__button" href="../index.html#portfolio">Volver al portafolio</a>
+    </div>
+
+</main>
+
+<footer>
+        <strong>Javier López</strong> · Analista de Sistemas  
+        <br>
+        © 2025 · Todos los derechos reservados
+</footer>
+
+</body>
+</html>

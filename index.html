@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo-container">
+            <a href="index.html" class="header__logo-link">
+                <span class="header__logo-text">Mi Portafolio</span>
+            </a>
+        </div>
+
+
+    <input class="header__checkbox" type="checkbox" id="open-menu">
+
+    <label class="header__open-nav-button" for="open-menu" aria-label="Abrir menú">
+        ☰
+    </label>
+
+    <nav class="header__nav">
+        <ul class="header__nav-list">
+            <li class="header__nav-item"><a href="#profile">Sobre mí</a></li>
+            <li class="header__nav-item"><a href="#portfolio">Proyectos</a></li>
+            <li class="header__nav-item"><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+    <main class="profile" id="profile">
+        <div class="profile__wrapper">
+            <div class="profile__img-container">
+                <img class="profile__img" src="fondo1.png" alt="">
+            </div>
+            <div class="profile__data-container">
+                <div class="profile__data">
+                    <div class="profile__description">
+                        <h1>Sobre mí</h1>
+                        <p>
+                            Soy Javier López, Técnico en Análisis de Sistemas orientado al desarrollo web.
+                            Cuento con experiencia en tecnologías como Java, JavaScript, Angular, PHP y SQL,
+                            desarrollando aplicaciones y sistemas CRUD tanto en frontend como backend.
+
+                            He trabajado en distintos proyectos académicos y personales, lo que me permitió
+                            adquirir experiencia práctica en el desarrollo de soluciones funcionales.
+                            Actualmente busco mi primera oportunidad profesional en IT donde pueda seguir
+                            creciendo y aportando valor.
+                        </p>
+                    </div>
+                    <div class="profile__skills-container">
+                        <h2>HABILIDADES</h2>
+                        <ul>
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--100">HTML</div>
+                                </div>
+                            </li>
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--100">CSS</div>
+                                </div>
+                            </li>
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--100">JavaScript</div>
+                                </div>
+                            </li>
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--100">JAVA</div>
+                                </div>
+                            </li>
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--100">SQL</div>
+                                </div>
+                            </li>
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--100">PHP</div>
+                                </div>
+                            </li>
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--100">ANGULAR</div>
+                                </div>
+                            </li>
+                            <li class="profile__skill">
+                                <div class="load-bar">
+                                    <div class="load-bar__bar bar--100">IONIC</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="portfolio" id="portfolio">
+    <h2 class="portfolio__title">PROYECTOS</h2>
+    <div class="portfolio__project-container">
+
+        <div class="portfolio__project project-java">
+            <a href="proyectos/java.html" class="portfolio__project-link">
+                <h2 class="portfolio__project-name">JAVA - Pedidos</h2>
+            </a>
+        </div>
+
+        <div class="portfolio__project project-java">
+            <a href="proyectos/javaInventario.html" class="portfolio__project-link">
+                <h2 class="portfolio__project-name">JAVA – Inventario</h2>
+            </a>
+        </div>
+
+        <div class="portfolio__project project-turnos">
+            <a href="proyectos/sistemaTurnos.html" class="portfolio__project-link">
+                <h2 class="portfolio__project-name">HTML + CSS + PHP – Sistema de Turnos</h2>
+            </a>
+        </div>
+
+        <div class="portfolio__project project-angular-facturacion">
+            <a href="proyectos/angularFacturacion.html" class="portfolio__project-link">
+                <h2 class="portfolio__project-name">ANGULAR – Facturación</h2>
+            </a>
+        </div>
+
+        <div class="portfolio__project project-angular-facturacion">
+            <a href="proyectos/angularUsuarios.html" class="portfolio__project-link">
+                <h2 class="portfolio__project-name">ANGULAR – ABM Usuarios</h2>
+            </a>
+        </div>
+
+        <div class="portfolio__project project-ionic">
+            <a href="proyectos/ionicChat.html" class="portfolio__project-link">
+                <h2 class="portfolio__project-name">IONIC – Mini Chat Global</h2>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+    
+    <section class="form" id="contact">
+        <h2 class="form__title">CONTACTO</h2>
+        <form class="form__form" action="">
+            <div class="form__input-container">
+                <label for="">
+                    <i class="fa-solid fa-envelope"></i> Correo Electrónico
+                    <input type="email" value="javi.97.lopez@hotmail.com" readonly onclick="this.select()">
+                </label>
+            </div>
+            <div class="form__input-container">
+                <label for="">
+                    <i class="fa-solid fa-phone"></i> Número de teléfono
+                    <input type="text" value="1126565637" readonly onclick="this.select()">
+                </label>
+            </div>
+        </form>
+    </section>
+
+
+    <footer>
+        <strong>Javier López</strong> · Analista de Sistemas  
+        <br>
+        © 2025 · Todos los derechos reservados
+    </footer>
+
+</body>
+</html> 

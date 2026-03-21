@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angular - ABM de Usuarios</title>
+    <link rel="stylesheet" href="../estilos.css">
+</head>
+
+<body>
+
+<header class="header">
+        <div class="header__logo-container">
+            <a href="../index.html" class="header__logo-link">
+                <span class="header__logo-text">Mi Portafolio</span>
+            </a>
+        </div>
+
+
+    <input class="header__checkbox" type="checkbox" id="open-menu">
+
+    <label class="header__open-nav-button" for="open-menu" aria-label="Abrir menú">
+        ☰
+    </label>
+
+    <nav class="header__nav">
+        <ul class="header__nav-list">
+            <li class="header__nav-item"><a href="#profile">Sobre mí</a></li>
+            <li class="header__nav-item"><a href="#portfolio">Proyectos</a></li>
+            <li class="header__nav-item"><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="project">
+
+    <p class="project__subtitle">
+        ABM de usuarios en Angular con Services y LocalStorage. 
+        Incluye formularios reactivos, validaciones y actualización dinámica de datos.
+    </p>
+
+    <section class="project__content">
+        <h2>Descripción</h2>
+        <p>
+            Este proyecto implementa un ABM (Alta, Baja, Modificación) de usuarios utilizando Angular, 
+            Services y LocalStorage como mecanismo de persistencia. Su objetivo es reforzar conceptos 
+            fundamentales de Angular como la comunicación entre componentes, uso de servicios, 
+            formularios reactivos y validaciones.
+        </p>
+    </section>
+
+    <section class="project__content">
+        <h2>Mi participación</h2>
+        <p>
+            Desarrollo completo del frontend en Angular. Implementé la lógica del CRUD de usuarios
+            mediante Services y formularios reactivos con validaciones. Manejo de LocalStorage
+            para persistencia de datos y actualización dinámica de la tabla de usuarios.
+            Proyecto orientado a reforzar buenas prácticas de Angular y separación de lógica/UI.
+        </p>
+    </section>
+
+    <section class="project__content">
+        <h2>Características principales</h2>
+        <ul class="project__list">
+            <li>Listado dinámico de usuarios almacenados en LocalStorage.</li>
+            <li>Alta, baja y modificación desde un formulario reactivo.</li>
+            <li>Validaciones básicas (nombre, email, edad, etc.).</li>
+            <li>Uso de Services para separar lógica de la UI.</li>
+            <li>Actualización automática de la tabla.</li>
+            <li>Persistencia simple sin backend.</li>
+        </ul>
+    </section>
+
+    <section class="project__content">
+        <h2>Tecnologías utilizadas</h2>
+        <ul class="project__tech">
+            <li>Angular</li>
+            <li>TypeScript</li>
+            <li>LocalStorage</li>
+            <li>FormBuilder (formularios reactivos)</li>
+            <li>HTML / CSS</li>
+        </ul>
+    </section>
+
+<!--  
+    <section class="project__content">
+        <h2>Estructura del proyecto</h2>
+        <ul class="project__list">
+            <li><strong>user.service.ts</strong> – Lógica del CRUD y persistencia en LocalStorage.</li>
+            <li><strong>users.component.ts</strong> – Listado y eliminación.</li>
+            <li><strong>user-form.component.ts</strong> – Formulario para alta y edición.</li>
+            <li><strong>models/user.ts</strong> – Definición de la interfaz del usuario.</li>
+            <li><strong>app-routing.module.ts</strong> – Navegación entre vistas.</li>
+        </ul>
+    </section>
+-->
+
+    <section class="project__content">
+        <h2>Repositorio</h2>
+        <p>
+            <a href="https://github.com/JaviLopez7/usuariosABM" 
+                target="_blank" 
+                rel="noopener"
+                style="text-decoration: none;">
+                Ver repositorio en GitHub
+            </a>
+        </p>
+    </section>
+
+    <div class="project__buttons">
+        <a class="project__button" href="../index.html#portfolio">Volver al portafolio</a>
+    </div>
+
+</main>
+
+<footer>
+        <strong>Javier López</strong> · Analista de Sistemas  
+        <br>
+        © 2025 · Todos los derechos reservados
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Java - Sistema de Pedidos</title>
+    <link rel="stylesheet" href="../estilos.css">
+</head>
+
+<body>
+
+<header class="header">
+        <div class="header__logo-container">
+            <a href="../index.html" class="header__logo-link">
+                <span class="header__logo-text">Mi Portafolio</span>
+            </a>
+        </div>
+
+
+    <input class="header__checkbox" type="checkbox" id="open-menu">
+
+    <label class="header__open-nav-button" for="open-menu" aria-label="Abrir menú">
+        ☰
+    </label>
+
+    <nav class="header__nav">
+        <ul class="header__nav-list">
+            <li class="header__nav-item"><a href="#profile">Sobre mí</a></li>
+            <li class="header__nav-item"><a href="#portfolio">Proyectos</a></li>
+            <li class="header__nav-item"><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="project">
+    <section class="project__header">
+        <h1>Sistema de Gestión de Pedidos - Java + MySQL</h1>
+        <p class="project__subtitle">Aplicación de escritorio desarrollada en Java utilizando Swing y MySQL.</p>
+    </section>
+
+    <section class="project__content">
+        <h2>Descripción</h2>
+        <p>
+            Proyecto académico desarrollado como parte del segundo parcial de Programación.
+            Permite gestionar productos, armar pedidos, calcular total y vuelto, y almacenar
+            registros en una base de datos MySQL. La interfaz gráfica está construida con Swing
+            y la aplicación utiliza JDBC para la comunicación con la base de datos.
+        </p>
+    </section>
+
+    <section class="project__content">
+        <h2>Mi participación</h2>
+        <p>
+            Desarrollo completo del proyecto: diseño de la base de datos, implementación de la lógica de pedidos,
+            cálculo de totales y vuelto, interfaces gráficas con Swing y conexión con MySQL mediante JDBC.
+            Integración de ventanas internas y menú superior para navegación.
+        </p>
+    </section>
+
+    <section class="project__content">
+        <h2>Características principales</h2>
+        <ul class="project__list">
+            <li>Búsqueda de productos por código con validaciones.</li>
+            <li>Tabla dinámica para armar pedidos con múltiples productos.</li>
+            <li>Cálculo automático de total y vuelto.</li>
+            <li>Guardado de pedidos con fecha y hora exactas.</li>
+            <li>Listados de pedidos realizados con posibilidad de eliminación.</li>
+            <li>Ventanas internas dentro de un DesktopPane y menú superior.</li>
+        </ul>
+    </section>
+
+    <section class="project__content">
+        <h2>Tecnologías utilizadas</h2>
+        <ul class="project__tech">
+            <li>Java (Swing)</li>
+            <li>MySQL</li>
+            <li>JDBC</li>
+            <li>LocalDate / LocalTime</li>
+            <li>MVC básico</li>
+        </ul>
+    </section>
+
+<!--  
+    <section class="project__content">
+        <h2>Estructura del proyecto</h2>
+        <ul class="project__list">
+            <li><strong>Producto.java</strong> – Modelo de datos de productos.</li>
+            <li><strong>Pedido.java</strong> – Modela fecha y hora del pedido.</li>
+            <li><strong>Conexion.java</strong> – Conexión a MySQL mediante JDBC.</li>
+            <li><strong>frmPrincipal.java</strong> – Interfaz principal del sistema.</li>
+            <li><strong>frmPedidos.java</strong> – Listado y administración de pedidos previos.</li>
+            <li><strong>frmCodigos.java</strong> – Ventana con listados de productos.</li>
+        </ul>
+    </section>
+-->
+
+    <section class="project__content">
+        <h2>Repositorio</h2>
+        <p><a href="https://github.com/JaviLopez7/Pedidos" target="_blank" style="text-decoration: none;">Ver repositorio en GitHub</a></p>
+    </section>
+
+    <div class="project__buttons">
+        <a class="project__button" href="../index.html#portfolio">Volver al portafolio</a>
+    </div>
+
+</main>
+
+<footer>
+        <strong>Javier López</strong> · Analista de Sistemas  
+        <br>
+        © 2025 · Todos los derechos reservados
+</footer>
+
+</body>
+</html>
